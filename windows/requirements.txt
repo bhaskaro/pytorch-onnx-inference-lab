@@ -1,0 +1,6 @@
+# Install torch and torchvision with the cu117 index as shown in README first.
+numpy<2
+Pillow>=9.5,<11
+onnx==1.16.2
+onnxruntime==1.19.2
+pytest>=7,<9

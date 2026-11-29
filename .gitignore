@@ -1,0 +1,15 @@
+.venv/
+.venv_onnx_gpu/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+data/MNIST/
+data/processed_digit.png
+benchmark_results.csv
+*.log
+/digit_classifier.pth
+/digit_classifier.onnx
+/digit_classifier_dynamic.onnx
+/data/digit_nine.png
