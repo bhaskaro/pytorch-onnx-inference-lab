@@ -1,9 +1,9 @@
 # Mac mini M4 / Apple Silicon
 
-Clone the repository after creating it on GitHub, replacing `YOUR_ACCOUNT` with your actual account name:
+Clone the repository from GitHub:
 
 ```sh
-git clone https://github.com/YOUR_ACCOUNT/pytorch-onnx-inference-lab.git
+git clone https://github.com/bhaskaro/pytorch-onnx-inference-lab.git
 cd pytorch-onnx-inference-lab
 ```
 
